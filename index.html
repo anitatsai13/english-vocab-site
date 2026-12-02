@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
 <title>英文單字學習網</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0071e3">
@@ -13,26 +14,27 @@
 <script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
 <style>
   :root{
-    --bg:#f5f5f7; --card:#ffffff; --ink:#1d1d1f; --muted:#6e6e73;
-    --brand:#0071e3; --brand-d:#0058b9; --l5:#ff453a; --l6:#30b0c7;
-    --l1:#0071e3; --l2:#af52de; --l3:#ff2d55; --l4:#ff9500;
-    --ok:#34c759; --bad:#ff3b30; --line:#e5e5ea; --shadow:0 4px 20px rgba(0,0,0,.06);
-    --tip:#ff9f0a;
+    color-scheme:dark;
+    --bg:#0f172a; --card:#1e293b; --ink:#f1f5f9; --muted:#94a3b8;
+    --brand:#60a5fa; --brand-d:#93c5fd; --l5:#f87171; --l6:#38bdf8;
+    --l1:#60a5fa; --l2:#c084fc; --l3:#fb7185; --l4:#fbbf24;
+    --ok:#4ade80; --bad:#f87171; --line:#334155; --shadow:0 6px 22px rgba(0,0,0,.35);
+    --tip:#fbbf24;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;
     -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;letter-spacing:-.01em;
     background:var(--bg);color:var(--ink);min-height:100vh;min-height:100dvh;overflow-x:hidden}
-  header{background:#fff;color:var(--ink);padding:34px 16px 26px;text-align:center;border-bottom:1px solid var(--line)}
+  header{background:#1e293b;color:var(--ink);padding:34px 16px 26px;text-align:center;border-bottom:1px solid var(--line)}
   header h1{margin:0;font-size:1.7rem;letter-spacing:-.02em;font-weight:700}
   header p{margin:8px 0 0;color:var(--muted);font-size:.95rem;font-weight:500}
-  header .hlink{display:inline-block;margin-top:10px;padding:5px 14px;border:1.5px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:700;background:#fff}
+  header .hlink{display:inline-block;margin-top:10px;padding:5px 14px;border:1.5px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:.85rem;font-weight:700;background:#253349}
   header .links{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
-  header .links a{color:var(--ink);text-decoration:none;font-size:.84rem;font-weight:700;border:1.5px solid var(--line);border-radius:999px;padding:5px 14px;background:#fff}
+  header .links a{color:var(--ink);text-decoration:none;font-size:.84rem;font-weight:700;border:1.5px solid var(--line);border-radius:999px;padding:5px 14px;background:#253349}
   .wrap{max-width:900px;margin:0 auto;padding:16px}
   .tabs{display:flex;gap:6px;justify-content:center;margin:14px 0;flex-wrap:wrap}
-  .tab{flex:1;min-width:130px;max-width:200px;padding:11px 8px;border:none;border-radius:14px;background:#e8e8ed;
+  .tab{flex:1;min-width:130px;max-width:200px;padding:11px 8px;border:none;border-radius:14px;background:#253349;
     color:var(--muted);font-size:.98rem;font-weight:700;cursor:pointer;transition:.15s}
   .tab.active{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
   .panel{display:none;animation:fade .25s}
@@ -244,6 +246,12 @@
   .phgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:2px 0 8px}
   .phgrid .phr{margin:0}
   @media(max-width:600px){.phgrid{grid-template-columns:1fr}}
+  .qcfg,.qcard,.opt,.scorebox,.exam,.pgcard,.pgles,.eopt,.phr,.exam .expl .tipbox{background:var(--card);color:var(--ink)}
+  .progress,.acct,.acct .btn,.abtns .btn,.abtns .btn.ghost{background:#253349;color:var(--ink)}
+  .item .sp,.vtbl th,.tagb,.sspk,.pgcard.on,.exam .expl,.phr .eg{background:#1e3a5f;color:var(--brand-d)}
+  .opt.correct,.eopt.correct,.pgst.done,.pgw.fixed{background:#0e2e20;color:var(--ok)}
+  .opt.wrong,.eopt.wrong,.review .r,.pgw{background:#36171d;color:var(--bad)}
+  .pgst.doing{background:#33260b;color:#fcd34d}.pgst.todo{background:#253349;color:var(--muted)}
 </style>
 </head>
 <body>
